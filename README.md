@@ -103,7 +103,7 @@ course-level distinctions. Complexity was not rewarded here.
 
 **4. Downsampling Denver to 5\% of original size**
 The Denver dataset was substantially larger than Anschutz and Boulder.
-Downsampling to 5\% (n$\approx$1,473) managed computational load while
+Downsampling to 5\% (n $\approx$ 1,473) managed computational load while
 preserving sufficient observations for reliable 10-fold cross-validation.
 A 70/30 train-test split was applied consistently across both supervised
 datasets.
